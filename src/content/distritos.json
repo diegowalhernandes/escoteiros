@@ -1,0 +1,297 @@
+{
+  "title": "Distritos Escoteiros",
+  "blocks": [
+    {
+      "tag": "h2",
+      "text": "Distritos Escoteiros"
+    },
+    {
+      "tag": "h2",
+      "text": "Distritos"
+    },
+    {
+      "tag": "p",
+      "text": "Tomando como base as Macrorregiões de Gestão Administrativa do Governo do Estado do Espírito Santo, nossa Região Escoteira está dividida em quatro Distritos Escoteiros, nomeados de acordo com os principais rios que cortam seus municípios, transmitindo não só a ideia de fluidez mas também de capilaridade, com os pequenos cursos de água, como cór regos, riachos e ribeirões se juntando para fortalecer os rios."
+    },
+    {
+      "tag": "p",
+      "text": "A proposta dos novos Distritos Escoteiros é integrar os Grupos Escoteiros que estão geograficamente próximos uns dos outros, compartilhando informações, experiências e atividades e buscando soluções, com a Diretoria Regional, para seus desafios em comum."
+    },
+    {
+      "tag": "h2",
+      "text": "Logos"
+    },
+    {
+      "tag": "p",
+      "text": "Os logos dos Distritos Escoteiros compartilham as cores da bandeira do Espírito Santo: rosa, azul e branco, significando a nossa união como uma só Região Escoteira."
+    },
+    {
+      "tag": "p",
+      "text": "As estrelas, uma para cada Distrito, estão posicionadas nos quatro pontos cardeais do nosso Estado (Norte, Sul, Leste e Oeste). O design desses logos foi um trabalho voluntário do Chefe Róbson Tambarotti, da Agency Design , de Cachoeiro de Itapemirim."
+    },
+    {
+      "tag": "h2",
+      "text": "1 - Distrito Rio São Mateus"
+    },
+    {
+      "tag": "p",
+      "text": "Cobre a região norte do Estado, incluindo São Mateus, Ecoporanga e Conceição da Barra, e é representando por uma pena, que remete aos índios Aimorés, primeiros habitantes daquelas terras."
+    },
+    {
+      "tag": "h2",
+      "text": "7º/ES Grupo Escoteiro Agenor de Souza Lé"
+    },
+    {
+      "tag": "p",
+      "text": "Rua Pernambuco, 90 Boa Vista Tel: (27) 99817-9312"
+    },
+    {
+      "tag": "h2",
+      "text": "21°/ES Guarany"
+    },
+    {
+      "tag": "p",
+      "text": "Rua Maria Ortiz, 89 (em frente ao COPBEM) Centro Tel: (27) 99986-8008"
+    },
+    {
+      "tag": "h2",
+      "text": "23°/ES Grupo Escoteiro Nhambu Ecoporanga"
+    },
+    {
+      "tag": "p",
+      "text": "A. Floriano Rubim, s/n° Centro Tel: (27) 99754-7598"
+    },
+    {
+      "tag": "h2",
+      "text": "2 - Distrito Rio Doce"
+    },
+    {
+      "tag": "p",
+      "text": "Abrangendo os municípios de Colatina, Linhares, Aracruz e João Neiva, seu símbolo é um rio, representando o Rio Doce, maior curso d’água do nosso Estado."
+    },
+    {
+      "tag": "h2",
+      "text": "8°/ES Grupo Escoteiro Pedro Nolasco"
+    },
+    {
+      "tag": "p",
+      "text": "Rua Negri Orestes s/n° Centro"
+    },
+    {
+      "tag": "h2",
+      "text": "2°/ES Grupo Escoteiro Marista"
+    },
+    {
+      "tag": "p",
+      "text": "Av. Champagnat, 225 Bairro Marista Tel: (27) 99763-4670"
+    },
+    {
+      "tag": "h2",
+      "text": "19°/ES Grupo Escoteiro Coqueiral"
+    },
+    {
+      "tag": "p",
+      "text": "Av. dos Coqueiros, s/n° Coquerial Tel: (27) 99256-4862"
+    },
+    {
+      "tag": "h2",
+      "text": "25°/ES Grupo Escoteiro Jequitibá"
+    },
+    {
+      "tag": "p",
+      "text": "Rua Celeste Scarpatti, 90 Jeriquitibá Tel: (27) 3270-7977"
+    },
+    {
+      "tag": "h2",
+      "text": "35°/ES Grupo Escoteiro Linhares"
+    },
+    {
+      "tag": "p",
+      "text": "Av. Guaçui, s/n° Bairro Shell Tel: (27) 9984-7650"
+    },
+    {
+      "tag": "h2",
+      "text": "3 - Distrito Rio Jacú"
+    },
+    {
+      "tag": "p",
+      "text": "Formado por todos os municípios da Grande Vitória e a Região Serrana, está representado por um beija-flor, passarinho típico das Serras Capixabas."
+    },
+    {
+      "tag": "p",
+      "text": "É o distrito que conta com o maior número de Grupos Escoteiros."
+    },
+    {
+      "tag": "h2",
+      "text": "16º/ES Grupo Escoteiro Barão de Teffé"
+    },
+    {
+      "tag": "p",
+      "text": "Rua Antônio Ataíde, 1077"
+    },
+    {
+      "tag": "p",
+      "text": "Centro"
+    },
+    {
+      "tag": "p",
+      "text": "Tel: (27) 98832-6570"
+    },
+    {
+      "tag": "h2",
+      "text": "17º/ES Grupo Escoteiro Cidade das Cachoeiras"
+    },
+    {
+      "tag": "p",
+      "text": "Centro Cultural José Ribeiro Tristão"
+    },
+    {
+      "tag": "p",
+      "text": "Av. Roberto Hollunder, s/n°"
+    },
+    {
+      "tag": "p",
+      "text": "Centro"
+    },
+    {
+      "tag": "p",
+      "text": "Tel: (27) 99927-1357"
+    },
+    {
+      "tag": "h2",
+      "text": "33º/ES Grupo Escoteiro Guerreiros de Helamã"
+    },
+    {
+      "tag": "p",
+      "text": "Horto Municipal de Maruípe"
+    },
+    {
+      "tag": "p",
+      "text": "Maruípe"
+    },
+    {
+      "tag": "p",
+      "text": "Tel: (27) 9821-1599"
+    },
+    {
+      "tag": "h2",
+      "text": "2°/ES Grupo Escoteiro Loren Reno"
+    },
+    {
+      "tag": "p",
+      "text": "Rua Independência, 26"
+    },
+    {
+      "tag": "p",
+      "text": "Cruzeiro do Sul"
+    },
+    {
+      "tag": "p",
+      "text": "Tel: (27)99607-67"
+    },
+    {
+      "tag": "h2",
+      "text": "4°/ES Grupo Escoteiro Chefe Gilberto de BArros Brito"
+    },
+    {
+      "tag": "p",
+      "text": "Rua Hilda Borges Vieira, 35125"
+    },
+    {
+      "tag": "p",
+      "text": "Muquiçaba"
+    },
+    {
+      "tag": "p",
+      "text": "Tel: (27) 99721-0737"
+    },
+    {
+      "tag": "h2",
+      "text": "11°/ES Grupo Escoteiro do Mar Ilha de Vitória"
+    },
+    {
+      "tag": "p",
+      "text": "Rua Belmiro Rodrigues da Silva. 145"
+    },
+    {
+      "tag": "p",
+      "text": "Enseada do Suá"
+    },
+    {
+      "tag": "p",
+      "text": "Tel: (27) 3322-7588"
+    },
+    {
+      "tag": "h2",
+      "text": "4 - Distrito Rio Itapemirim"
+    },
+    {
+      "tag": "p",
+      "text": "Abrangendo os municípios do sul do Estado, seu símbolo é uma garça, pássaro que até hoje pode ser visto nas pedras do Rio Itapemirim."
+    },
+    {
+      "tag": "h2",
+      "text": "6º/ES Grupo Escoteiro Baden Powell"
+    },
+    {
+      "tag": "p",
+      "text": "Atílio Vivacqua"
+    },
+    {
+      "tag": "p",
+      "text": "Praça da Prefeitura Municipal"
+    },
+    {
+      "tag": "p",
+      "text": "Praça José Valentim, 2"
+    },
+    {
+      "tag": "p",
+      "text": "Centro"
+    },
+    {
+      "tag": "p",
+      "text": "Tel: (28) 99917-5917"
+    },
+    {
+      "tag": "h2",
+      "text": "32º/ES Grupo Escoteiro Marapé"
+    },
+    {
+      "tag": "p",
+      "text": "Atílio Vivacqua"
+    },
+    {
+      "tag": "p",
+      "text": "Praça da Prefeitura Municipal"
+    },
+    {
+      "tag": "p",
+      "text": "Praça José Valentim, 2"
+    },
+    {
+      "tag": "p",
+      "text": "Centro"
+    },
+    {
+      "tag": "h2",
+      "text": "34º/ES Grupo Escoteiro Mimosos do Sul"
+    },
+    {
+      "tag": "p",
+      "text": "Mimoso do Sul"
+    },
+    {
+      "tag": "p",
+      "text": "Sítio Chafariz"
+    },
+    {
+      "tag": "p",
+      "text": "Rua Crispim Braga, s/n°"
+    },
+    {
+      "tag": "p",
+      "text": "Pombal"
+    }
+  ]
+}

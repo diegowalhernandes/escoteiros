@@ -1,0 +1,96 @@
+.demo-banner {
+  background: #10284f;
+  color: #fff;
+  text-align: center;
+  font-size: 13px;
+  padding: 8px 16px;
+}
+
+.demo-banner a { color: #fff; }
+
+.painel {
+  background: #f4f6f8;
+  min-height: 70vh;
+}
+
+.painel-box {
+  width: min(960px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 56px;
+}
+
+.painel h1 { margin: 0 0 8px; }
+
+.painel form.editor,
+.painel form.login {
+  display: grid;
+  gap: 14px;
+  max-width: 720px;
+}
+
+.painel label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.painel input,
+.painel textarea,
+.painel select {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid #cfd6de;
+  border-radius: 3px;
+  width: 100%;
+}
+
+.painel small { font-weight: 400; color: #5c6770; }
+
+.painel table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.painel th,
+.painel td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #e4e8ee;
+  vertical-align: top;
+}
+
+.painel .secao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.painel .acoes {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.painel .ok,
+.painel .erro {
+  padding: 12px 14px;
+  border-radius: 3px;
+}
+
+.painel .ok { background: #e5f4ea; }
+.painel .erro { background: #fde8e8; }
+
+.painel .preview {
+  max-width: 280px;
+  max-height: 160px;
+  object-fit: cover;
+}
+
+.ghost {
+  background: transparent;
+  color: var(--navy);
+  border: 1px solid var(--navy);
+}

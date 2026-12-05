@@ -1,0 +1,85 @@
+{
+  "title": "Processo de pré-inscrição",
+  "blocks": [
+    {
+      "tag": "p",
+      "text": "Pré-inscrição em iniciativas de formação"
+    },
+    {
+      "tag": "p",
+      "text": "O processo de pré-inscrição é composto pelos passos seguintes. Clique aqui para fazer o download do desenho do processo de pré-inscrição em formato BPMN ."
+    },
+    {
+      "tag": "h2",
+      "text": "Alinhar com o APF"
+    },
+    {
+      "tag": "p",
+      "text": "O interessado em participar do curso, módulo ou oficina alinha com seu APF sobre seu interesse, preparação e disponibilidade para particiapr da iniciativa de formação"
+    },
+    {
+      "tag": "h2",
+      "text": "Preencher o Formulário de pré-inscrição"
+    },
+    {
+      "tag": "p",
+      "text": "Você clica no link para acessar o formulário de pré-inscrição."
+    },
+    {
+      "tag": "h2",
+      "text": "Aguardar aprovação do APF"
+    },
+    {
+      "tag": "p",
+      "text": "A pré-inscrição só é confirmada depois que o APF responde o e-mail de consulta aprovando a pré-inscrição."
+    },
+    {
+      "tag": "h2",
+      "text": "Aguardar atingir o número mínimo"
+    },
+    {
+      "tag": "p",
+      "text": "A oferta de cada iniciativa de formação está condicionada ao número mínimo de pré-inscritos confirmados pelo APF. Quando é atingido este número, o processo de oferta da iniciativa de formação é iniciado."
+    },
+    {
+      "tag": "h2",
+      "text": "Receber comunicado de inscrições abertas"
+    },
+    {
+      "tag": "p",
+      "text": "A inscrição para uma nova turma da iniciativa de formação é aberta no Paxtu assim que o número mínimo de pré-inscritos é atingido e os pré-inscritos são imediatamente comunicados sobre a abertura das inscrições, mesmo antes da publicação da oferta no site Regional."
+    },
+    {
+      "tag": "h2",
+      "text": "Aberta 24x365"
+    },
+    {
+      "tag": "p",
+      "text": "Diferente da inscrição, que é aberta por um prazo curto e definido, antes do início de cada turma, a pré-inscrição fica aberta 24h por dia, 365 dias por ano."
+    },
+    {
+      "tag": "h2",
+      "text": "APF junto desde o início"
+    },
+    {
+      "tag": "p",
+      "text": "O APF precisa aprovar a pré-inscrição para que seja efetivada. Assim, é estimulada a interação entre APF e assessorado."
+    },
+    {
+      "tag": "h2",
+      "text": "Oferta de inscrição sob demanda"
+    },
+    {
+      "tag": "p",
+      "text": "A quantidade de pré-inscritos direciona a oferta de cursos, oficinas e módulos que tem mais demanda na região."
+    },
+    {
+      "tag": "h2",
+      "text": "Lista de inicativas de formação disponíveis para pré-inscrição​"
+    },
+    {
+      "tag": "p",
+      "text": "A realização da pré-inscrição não garante oferta e nem a inscrição do voluntário na iniciativa de formação, caso ela seja oferecida."
+    }
+  ]
+}
